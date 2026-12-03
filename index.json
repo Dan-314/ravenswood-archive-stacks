@@ -1791,6 +1791,15 @@
     ]
   },
   {
+    "hash": "0c3d64f843df7e823641792b4ce4e829",
+    "name": "Make a Wish",
+    "author": "kilopeach",
+    "character_count": 27,
+    "sources": [
+      "ravenswoodarchive"
+    ]
+  },
+  {
     "hash": "1619ab67a422cbdff665afd18eac7103",
     "name": "Make a Wish",
     "author": "kilopeach",
@@ -3784,6 +3793,15 @@
     "name": "War of Whispers",
     "author": "McGiggles",
     "character_count": 30,
+    "sources": [
+      "ravenswoodarchive"
+    ]
+  },
+  {
+    "hash": "7bb594c0be9a5a735f78f50a0c11d6b9",
+    "name": "Way Down Hadestown",
+    "author": "Goldfish and Polo Gallo",
+    "character_count": 47,
     "sources": [
       "ravenswoodarchive"
     ]
